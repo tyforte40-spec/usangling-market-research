@@ -13,7 +13,7 @@ The database is rebuilt from scratch on every run. File types are detected from 
 header row, so Meta's export filenames can stay as they are. Re-uploaded copies of
 the same file are skipped by content hash.
 
-## Adding new exports (Carp Squad, Ice Fishing, Street Fishing, daily follower data)
+## Adding new exports 
 
 1. Drop the CSVs into `data/raw/`. Overlapping date ranges are fine: a post that appears
    twice keeps the row from the export that ends latest.
