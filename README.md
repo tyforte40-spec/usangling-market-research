@@ -54,5 +54,4 @@ the same file are skipped by content hash.
 - Lifetime metrics favor older posts: 2025 posts have had more time to collect views.
 - Daily "Unique user engagements" is zero for every page before about June 2025, so it
   cannot support a 2025 vs 2026 comparison.
-- Post-level totals will not match the PDF, which used Page-level views.
 - No follower counts yet.
